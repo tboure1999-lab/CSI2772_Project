@@ -1,0 +1,12 @@
+﻿.vs/
+Project_.9f7e5e31/
+*.pdb
+*.idb
+*.exe
+*.obj
+*.o
+Debug/
+Release/
+bin/
+obj/
+*.log
